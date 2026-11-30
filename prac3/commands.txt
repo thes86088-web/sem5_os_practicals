@@ -1,0 +1,14 @@
+>> touch ostext.txt
+
+>> nano practical3.c
+
+>> gcc practical3.c -o output
+
+>> ./output
+
+>> cat ostext.txt
+
+/*
+output :
+  "This file has been written by Durvesh"
+*/
