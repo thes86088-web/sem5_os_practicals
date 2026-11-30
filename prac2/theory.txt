@@ -1,0 +1,10 @@
+1. system call :
+a sys call is a controlled interface that lets a user program request service from the operating system kernel
+
+2. fork() call :
+- creates a new process that is a copy of the calling process 
+- both continue from point after the call, but have different pids
+- return value is 
+  + called in parent ->  child's pid
+  + called in child  ->  0
+  + failed           -> -1
