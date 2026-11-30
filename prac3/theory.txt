@@ -1,0 +1,48 @@
+1. open() 
+  - used to access a file object using its path
+
+  - args :
+    + int flag 
+      # O_CREATE
+      # O_RDONLY
+      # O_WRONLY
+      # O_RDWR
+
+  - return :
+    int fd = file descriptor
+      + -1 = failed
+      + 0  = standard input
+      + 1  = standard output
+      + 2  = standard error
+
+2. write()
+  - used to write content inside a file
+
+  - args :
+    + int      file_descriptor
+    + const    char *message
+    + size_t   message.txt
+
+3. lseek()
+  - used to modify the cursor position inside a file
+
+  - args :
+    + int file_descriptor
+    + 0, SEEK_SET = reset cursor at top of the file
+
+4. read()
+  - used to read the content from a file
+
+  - args :
+    + int     file_descriptor
+    + char[]  buffer
+    + size_t  read_size
+
+
+5. close()
+  used to :
+  - deallocate file descriptor
+  - exit the file scope
+
+  -args :
+   + int file_descriptor 
