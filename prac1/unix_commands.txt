@@ -1,0 +1,29 @@
+1. whoami = prints the current logged-in username
+
+2. pwd = prints the present working directory
+
+3. ls = lists files and directories in the current directory
+
+4. ls -l = lists directory content in long format
+
+5. ls -al = lists all entries ( including hidden files ) in long format 
+
+6. touch = creates and empty file if it doesnt exist
+
+7. vi = opens vi/vim text editor to create or edit files
+
+8. mkdir = makes a new directory
+
+9. cd = changes the current directory
+
+10. cat = used to view file content ( concatenates ad prints files to standard output )
+
+11. echo = prints text/strings to the standard output
+
+12. history = shows the list of previously executed commands in the current session
+
+13. rm = removes files
+
+14. rm -r = removes directories
+
+15. cp = copies files and directories
